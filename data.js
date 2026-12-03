@@ -2,7 +2,7 @@
 // Event dates are fixed (YYYY-MM-DD). Past events hide themselves automatically.
 // Fields on PLACES entries are optional: hours, liveMusic, phone, details, link, isNew.
 
-const LAST_UPDATED = "2026-11-30";
+const LAST_UPDATED = "2026-12-03";
 
 // Hand-written events.
 const MANUAL_EVENTS = [
@@ -21,51 +21,6 @@ const MANUAL_EVENTS = [
 
 // AUTO-EVENTS-START
 const AUTO_EVENTS = [
-  {
-    "title": "Simsbury Youth Service Advisory Board",
-    "date": "2026-11-30",
-    "time": "2:30 PM",
-    "place": "Simsbury High School, 34 Farms Village Road",
-    "category": "meetings",
-    "link": "https://www.simsbury-ct.gov/calendar.aspx?CID=14",
-    "src": "town"
-  },
-  {
-    "title": "Age-Friendly Community Subcommittee Meeting",
-    "date": "2026-12-01",
-    "time": "2:30 PM",
-    "place": "Town of Simsbury",
-    "category": "meetings",
-    "link": "https://www.simsbury-ct.gov/calendar.aspx?CID=14",
-    "src": "town"
-  },
-  {
-    "title": "Conservation Commission/Inland Wetlands and Watercourses Agency",
-    "date": "2026-12-01",
-    "time": "7:00 PM",
-    "place": "Main Meeting Room, Simsbury Town Hall, 933 Hopmeadow Street",
-    "category": "meetings",
-    "link": "https://www.simsbury-ct.gov/calendar.aspx?CID=14",
-    "src": "town"
-  },
-  {
-    "title": "Retirement Plan Subcommittee",
-    "date": "2026-12-01",
-    "time": "8:00 AM",
-    "place": "Town of Simsbury",
-    "category": "meetings",
-    "link": "https://www.simsbury-ct.gov/calendar.aspx?CID=14",
-    "src": "town"
-  },
-  {
-    "title": "Open Space Committee",
-    "date": "2026-12-02",
-    "time": "5:00 PM",
-    "place": "Town of Simsbury",
-    "category": "meetings",
-    "link": "https://www.simsbury-ct.gov/calendar.aspx?CID=14",
-    "src": "town"
-  },
   {
     "title": "Culture, Parks and Recreation Commission",
     "date": "2026-12-03",
