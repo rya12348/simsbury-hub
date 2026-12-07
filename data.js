@@ -2,7 +2,7 @@
 // Event dates are fixed (YYYY-MM-DD). Past events hide themselves automatically.
 // Fields on PLACES entries are optional: hours, liveMusic, phone, details, link, isNew.
 
-const LAST_UPDATED = "2026-12-06";
+const LAST_UPDATED = "2026-12-07";
 
 // Hand-written events.
 const MANUAL_EVENTS = [
@@ -169,7 +169,7 @@ const AUTO_EVENTS = [
     "title": "Board of Finance",
     "date": "2026-12-15",
     "time": "5:45 PM",
-    "place": "Main Meeting Room, Town Hall , 933 Hopmeadow Street",
+    "place": "Simsbury Public Library, 725 Hopmeadow Street",
     "category": "meetings",
     "link": "https://www.simsbury-ct.gov/calendar.aspx?CID=14",
     "src": "town"
