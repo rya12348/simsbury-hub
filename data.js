@@ -2,7 +2,7 @@
 // Event dates are fixed (YYYY-MM-DD). Past events hide themselves automatically.
 // Fields on PLACES entries are optional: hours, liveMusic, phone, details, link, isNew.
 
-const LAST_UPDATED = "2026-12-10";
+const LAST_UPDATED = "2026-12-11";
 
 // Hand-written events.
 const MANUAL_EVENTS = [
@@ -21,24 +21,6 @@ const MANUAL_EVENTS = [
 
 // AUTO-EVENTS-START
 const AUTO_EVENTS = [
-  {
-    "title": "Personnel Subcommittee",
-    "date": "2026-12-10",
-    "time": "9:00 AM",
-    "place": "Simsbury Town Hall, Main Meeting Room, 933 Hopmeadow Street",
-    "category": "meetings",
-    "link": "https://www.simsbury-ct.gov/calendar.aspx?CID=14",
-    "src": "town"
-  },
-  {
-    "title": "Water Pollution Control Authority",
-    "date": "2026-12-10",
-    "time": "7:00 PM",
-    "place": "Water Pollution Control Facility Conference Room, 36 Drake Hill Road",
-    "category": "meetings",
-    "link": "https://www.simsbury-ct.gov/calendar.aspx?CID=14",
-    "src": "town"
-  },
   {
     "title": "Simsbury Housing Authority",
     "date": "2026-12-11",
