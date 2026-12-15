@@ -2,7 +2,7 @@
 // Event dates are fixed (YYYY-MM-DD). Past events hide themselves automatically.
 // Fields on PLACES entries are optional: hours, liveMusic, phone, details, link, isNew.
 
-const LAST_UPDATED = "2026-12-13";
+const LAST_UPDATED = "2026-12-15";
 
 // Hand-written events.
 const MANUAL_EVENTS = [
@@ -21,51 +21,6 @@ const MANUAL_EVENTS = [
 
 // AUTO-EVENTS-START
 const AUTO_EVENTS = [
-  {
-    "title": "Board of Selectmen",
-    "date": "2026-12-14",
-    "time": "6:00 PM",
-    "place": "Simsbury Town Hall, Main Meeting Room, 933 Hopmeadow Street",
-    "category": "meetings",
-    "link": "https://www.simsbury-ct.gov/calendar.aspx?CID=14",
-    "src": "town"
-  },
-  {
-    "title": "Design Review Board - SPECIAL MEETING",
-    "date": "2026-12-14",
-    "time": "5:30 PM",
-    "place": "Simsbury Public Library, FSPL Room, 725 Hopmeadow Street, Simsbury, CT 06070",
-    "category": "meetings",
-    "link": "https://www.simsbury-ct.gov/calendar.aspx?CID=14",
-    "src": "town"
-  },
-  {
-    "title": "Juvenile Review Board",
-    "date": "2026-12-14",
-    "time": "9:30 AM",
-    "place": "Eno Memorial Hall, 754 Hopmeadow Street",
-    "category": "meetings",
-    "link": "https://www.simsbury-ct.gov/calendar.aspx?CID=14",
-    "src": "town"
-  },
-  {
-    "title": "Simsbury Public Library Board of Trustees",
-    "date": "2026-12-14",
-    "time": "7:00 PM",
-    "place": "Weatogue Room, Simsbury Public Library, 725 Hopmeadow Street",
-    "category": "meetings",
-    "link": "https://www.simsbury-ct.gov/calendar.aspx?CID=14",
-    "src": "town"
-  },
-  {
-    "title": "Zoning Commission - SPECIAL MEETING",
-    "date": "2026-12-14",
-    "time": "7:00 PM",
-    "place": "Simsbury Public Library, FSPL Room, 725 Hopmeadow Street, Simsbury, CT 06070",
-    "category": "meetings",
-    "link": "https://www.simsbury-ct.gov/calendar.aspx?CID=14",
-    "src": "town"
-  },
   {
     "title": "Board of Finance",
     "date": "2026-12-15",
@@ -130,7 +85,7 @@ const AUTO_EVENTS = [
     "src": "town"
   },
   {
-    "title": "Planning Commission",
+    "title": "Planning Commission - CANCELLED",
     "date": "2026-12-22",
     "time": "7:00 PM",
     "place": "Main Meeting Room, Town Hall, 933 Hopmeadow Street",
