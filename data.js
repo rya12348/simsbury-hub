@@ -34,7 +34,7 @@ const AUTO_EVENTS = [
     "title": "Conservation Commission/Inland Wetlands and Watercourses Agency",
     "date": "2026-12-15",
     "time": "7:00 PM",
-    "place": "Board of Education Conference Room, Town Hall, 933 Hopmeadow Street",
+    "place": "Main Meeting Room, Town Hall, 933 Hopmeadow Street",
     "category": "meetings",
     "link": "https://www.simsbury-ct.gov/calendar.aspx?CID=14",
     "src": "town"
@@ -67,7 +67,7 @@ const AUTO_EVENTS = [
     "src": "town"
   },
   {
-    "title": "Design Review Board",
+    "title": "Design Review Board - CANCELLED",
     "date": "2026-12-21",
     "time": "5:30 PM",
     "place": "Main Meeting Room, Town Hall, 933 Hopmeadow Street",
@@ -76,7 +76,7 @@ const AUTO_EVENTS = [
     "src": "town"
   },
   {
-    "title": "Zoning Commission",
+    "title": "Zoning Commission - CANCELLED",
     "date": "2026-12-21",
     "time": "7:00 PM",
     "place": "Main Meeting Room, Town Hall, 933 Hopmeadow Street",
